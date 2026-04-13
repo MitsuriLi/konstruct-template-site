@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+.hero {
+    height: 768px;
+    background-image: url('image/hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    color: #FFFFFF;
+}
+.heroLogo {
+    position: absolute;
+    top: 35px;
+    width: 102px;
+    height: 23px;
+    background: url('image/projeco-logo.png') no-repeat center/contain;
+}
+.heroTitle {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 60px;
+    font-weight: 400;
+    letter-spacing: 5.71px;
+}
+.heroSubtitle {
+    font-size: 16px;
+    font-weight: 600;
+}
+.heroScroll {
+    position: absolute;
+    bottom: 75px;
+    left: 0;
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3.7px;
+}
+.container {
+    max-width: 941px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00A4E5;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    padding: 11px 29px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.btn:hover {
+    background-color: #0086c2;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2.31px;
+    color: #48555B;
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 2px;
+    background-color: #00A4E5;
+    margin: 10px auto 0;
+}
+
+
+.navbar {
+    border-bottom: 1px solid #E6E6E6;
+    background: #FFFFFF;
+    padding: 20px 0;
+}
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 941px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.navLogo {
+    width: 80px;
+    height: 18px;
+    background: url('image/projeco-logo-black.png') no-repeat center/contain;
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: #48555B;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 1.1px;
+}
+.nav-menu a:hover {
+    color: #00A4E5;
+}
+
+.story {
+    padding: 60px 0 80px;
+}
+.storyGrid {
+    display: flex;
+    gap: 80px;
+    align-items: flex-end;
+}
+.storyText h3 {
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #48555B;
+    line-height: 1.4;
+}
+.storyText p {
+    font-size: 13px;
+    line-height: 23px;
+    letter-spacing: 0.19px;
+    color: #48555B;
+}
+.konstruct {
+    color: #00A4E5;
+}
+
+.storyCards {
+    display: flex;
+    gap: 20px;
+}
+.storyCard {
+    width: 140px;
+    height: 224px;
+    background-size: cover;
+    background-position: center;
+    font-size: 24px;
+    font-weight: 800;
+    padding: 12px;
+    color: #FFFFFF;
+}
+.capabilities {
+    padding-bottom: 115px;
+}
+.capabilitiesTop {
+    display: flex;
+    align-items: center;
+    gap: 72px;
+    margin-bottom: 78px;
+}
+.capabilitiesTop .section-title {
+    margin-bottom: 0;
+    text-align: left;
+    white-space: nowrap;
+}
+.capabilitiesTop .section-title::after {
+    margin-left: 0;
+}
+.capabilitiesDesc {
+    font-size: 11px;
+    letter-spacing: 0.2px;
+    max-width: 405px;
+}
+.capabilitiesTop .btn {
+    margin-left: auto;
+}
+.services {
+    display: flex;
+    gap: 27px;
+}
+.service {
+    border: 1px solid #E6E6E6;
+    padding: 38px 22px;
+    flex: 1;
+}
+.serviceIcon {
+    width: 65px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.service h4 {
+    font-size: 16px;
+    margin-bottom: 13px;
+    font-weight: 700;
+}
+
+.service p {
+    font-size: 13px;
+    color: #48555B;
+}
+
+.cta {
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.ctaContent h2 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 35px;
+    font-weight: 700;
+    color: #48555B;
+}
+
+.newsletter {
+    background-color: #171E24;
+    padding: 30px 0;
+}
+
+.newsletterContainer {
+    max-width: 941px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.newsletterContainer h3 {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.newsletterForm {
+    display: flex;
+}
+
+.newsletterForm input {
+    width: 250px;
+    padding: 11px 16px;
+    border: 1px solid #979797;
+}
+
+.newsletterForm .btn {
+    border-radius: 0;
+}
+
+.footer {
+    background: #141A20;
+    color: #fff;
+    font-size: 11px;
+}
+
+.footerMain {
+    display: flex;
+    gap: 70px;
+    padding: 45px 20px 40px;
+}
+
+.footerCol {
+    flex: 1;
+}
+
+.footerCol h4 {
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.9px;
+    margin-bottom: 20px;
+}
+
+.footerLogo {
+    width: 102px;
+    height: 23px;
+    background: url('image/projeco-logo.png') no-repeat center/contain;
+}
+
+.footerCol p {
+    margin-top: 15px;
+    line-height: 19px;
+    letter-spacing: 0.85px;
+}
+
+.footerLinks-group {
+    display: flex;
+    gap: 35px;
+}
+
+.footerLinks-group ul {
+    list-style: none;
+}
+
+.footerLinks-group a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 2.2;
+}
+
+.footerLinks-group a:hover {
+    color: #00A4E5;
+}
+
+.footerCol a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.socials {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.socials img {
+    width: 14px;
+    height: 14px;
+    filter: brightness(0) invert(1);
+}
+
+.footerBottom {
+    background: #171E24;
+    text-align: center;
+    padding: 22px;
+    letter-spacing: 0.8px;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-menu {
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero {
+        height: 600px;
+    }
+    .heroTitle {
+        font-size: 40px;
+        letter-spacing: 3px;
+        padding: 0 15px;
+    }
+    .heroSubtitle {
+        font-size: 14px;
+    }
+    .storyGrid {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .storyText {
+        order: 1;
+    }
+    .storyCards {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        order: 2; 
+    }
+    .storyCard {
+        flex: 1;
+        max-width: 100px;
+        height: 140px;
+        font-size: 16px;
+        padding: 8px;
+    }
+    .capabilitiesTop {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .capabilitiesTop .section-title {
+        white-space: normal;
+    }
+    .services {
+        flex-direction: column;
+    }
+    .newsletterContainer {
+        flex-direction: column;
+        text-align: center;
+    }
+    .newsletterForm {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .newsletterForm input {
+        width: 100%;
+    }
+    .newsletterForm .btn {
+        width: 100%;
+        text-align: center;
+    }
+    .footerMain {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footerLinks-group {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .cta {
+        min-height: 400px;
+    }
+    .ctaContent h2 {
+        font-size: 24px;
+    }
+}
